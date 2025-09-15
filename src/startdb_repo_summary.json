@@ -1,0 +1,16 @@
+{
+  "files": [
+    ".gitignore",
+    "README.md",
+    "estrutura-repositorio.png",
+    "jest.config.js",
+    "package-lock.json",
+    "package.json",
+    "src/",
+    "src/abrigo-animais.js",
+    "src/abrigo-animais.test.js"
+  ],
+  "doc_candidates": [
+    "README.md"
+  ]
+}
